@@ -16,7 +16,7 @@ follow me because im cool
  ![](https://komarev.com/ghpvc/?username=fromagechips&color=dbdbdb&style=flat-square&label=popularity)
 
 
- almost always down to help with my supporter
+ loser 4 doublestinger & megastar
 
 ‎ ‎ ‎ [strawpage](https://whenthefromage.straw.page) , </br>
    ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎  ‎ ‎ ‎ ‎ ‎[atabook](https://fromagechips.atabook.org) , </br>
