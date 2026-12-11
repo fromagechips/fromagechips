@@ -1,13 +1,14 @@
 
 <br>
 
-<img src="https://github.com/user-attachments/assets/28ee0fc3-eee5-4afd-89f6-882f6fbded3b" width="270" align="left">
+<img src="https://github.com/user-attachments/assets/6a20fda0-7d7b-48e7-a1b9-d5d408ff1135" width="270" align="left">
 
 </br>
 
 <br>
 
 follow me because im cool
+
 
 
 
