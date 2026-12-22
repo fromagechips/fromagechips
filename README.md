@@ -7,21 +7,27 @@
 
 <br>
 
-follow me because im cool
+
+
+<table>
+  <tr>
+    <td>
+      <p>Transformers enjoyer</p>
+    </td>
+  </tr>
+</table>
+</div>
 
 
 
 
 
+ ![](https://komarev.com/ghpvc/?username=fromagechips&color=000000&style=for-the-badge&label=popularity)
 
 
 
- ![](https://komarev.com/ghpvc/?username=fromagechips&color=dbdbdb&style=flat-square&label=popularity)
-
-
-
-‎ ‎ ‎ [strawpage](https://whenthefromage.straw.page) , </br>
-   ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎  ‎ ‎ ‎ ‎ ‎[atabook](https://fromagechips.atabook.org) , </br>
+‎ ‎ ‎ [strawpage](https://whenthefromage.straw.page) （*＾-＾*） </br>
+   ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎  ‎ ‎ ‎ ‎ ‎[atabook](https://fromagechips.atabook.org) ✿ </br>
 
 
 
