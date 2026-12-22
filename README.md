@@ -29,7 +29,7 @@
 
 
 ‎ ‎ ‎ [strawpage](https://whenthefromage.straw.page) （*＾-＾*） </br>
-   ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎  ‎ ‎ ‎ ‎ ‎[atabook](https://fromagechips.atabook.org) ✿ </br>
+   ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎  ‎ ‎ ‎ ‎ ‎[atabook](https://fromagechips.atabook.org)  </br>
 
 
 
