@@ -8,17 +8,17 @@
 <br>
 
 <p align=center>
-$\texttt{\color{#dd2013}AHHHHHHHHHHHHHHH TESTTEST}$
-
 
 <table>
   <tr>
     <td>
-      <p>Transformers enjoyer</p>
+      <p>${\textbf{\color{##000000}Tra}}$ ${\textbf{\color{#231434}nsf}}$ ${\textbf{\color{#371739}orm}}$ ${\textbf{\color{#221011}ers}}$ ${\textbf{\color{#49182B} enj}}$  ${\textbf{\color{#B7BBC4}oyer}}$</p>
     </td>
   </tr>
 </table>
 </div>
+
+
 
 
 
